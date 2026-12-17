@@ -1,6 +1,6 @@
 ---
 layout: spropost
-title: There is only 
+title: There is only Hoodie
 shirt:
 print:
 price:
