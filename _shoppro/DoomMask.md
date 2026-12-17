@@ -5,7 +5,7 @@ shirt:
 print:
 price:
 headline:
-picture: /assets/images/shop/proD/dMask.png
+picture: /assets/images/shop/proD/dMask.jpg
 ---
 
 <div id='product-component-1797492384869'></div>
