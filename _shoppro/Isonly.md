@@ -5,7 +5,7 @@ shirt:
 print:
 price:
 headline:
-picture: /assets/images/shop/proD/Isonly.png
+picture: /assets/images/shop/proD/Isonly.jpg
 ---
 
 <div id='product-component-1797492100233'></div>
